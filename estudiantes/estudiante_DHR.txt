@@ -1,0 +1,12 @@
+Nombre: Diego Hernández Ruiz
+Edad: 17
+
+Calificaciones (escala de 1 a 100):
+Español: 78
+Matemáticas: 91
+Inglés: 82
+Computación: 94
+Deportes (actividades físicas): 89
+Físicas: 96
+Química: 87
+Biología: 80

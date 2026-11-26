@@ -1,0 +1,76 @@
+{
+  "careers": [
+    {
+      "name": "Ingeniería en Software o Sistemas",
+      "description": "Diseño y desarrollo de programas, aplicaciones, plataformas y soluciones digitales.",
+      "related_subjects": ["Computación", "Matemáticas", "Inglés"],
+      "interest_keywords": ["programación", "tecnología", "computadoras", "aplicaciones", " videojuegos", "resolver problemas", "lógica", "datos", "inteligencia artificial"]
+    },
+    {
+      "name": "Ingeniería Mecatrónica",
+      "description": "Integra mecánica, electrónica y programación para crear sistemas automatizados y robots.",
+      "related_subjects": ["Matemáticas", "Físicas", "Computación"],
+      "interest_keywords": ["robots", "robótica", "máquinas", "electrónica", "automatización", "construir", "tecnología", "programación"]
+    },
+    {
+      "name": "Ingeniería Civil",
+      "description": "Planeación, diseño y construcción de infraestructura como edificios, puentes y vías.",
+      "related_subjects": ["Matemáticas", "Físicas", "Computación"],
+      "interest_keywords": ["construcción", "edificios", "puentes", "ciudades", "diseño", "planos", "infraestructura", "espacios"]
+    },
+    {
+      "name": "Ingeniería Química",
+      "description": "Diseño y mejora de procesos para transformar materias primas en productos de manera segura y eficiente.",
+      "related_subjects": ["Química", "Matemáticas", "Físicas"],
+      "interest_keywords": ["química", "experimentos", "laboratorio", "procesos", "materiales", "energía", "medio ambiente", "industria"]
+    },
+    {
+      "name": "Biología",
+      "description": "Estudio de los seres vivos, sus procesos, evolución y relación con el ambiente.",
+      "related_subjects": ["Biología", "Química", "Inglés"],
+      "interest_keywords": ["naturaleza", "animales", "plantas", "ecosistemas", "investigación", "ciencia", "medio ambiente", "seres vivos"]
+    },
+    {
+      "name": "Química o Químico Farmacéutico",
+      "description": "Estudio de sustancias, materiales y sus transformaciones; algunas rutas se enfocan en análisis y productos farmacéuticos.",
+      "related_subjects": ["Química", "Biología", "Matemáticas"],
+      "interest_keywords": ["química", "laboratorio", "medicamentos", "experimentos", "salud", "investigación", "ciencia", "análisis"]
+    },
+    {
+      "name": "Diseño Industrial",
+      "description": "Creación y mejora de productos considerando función, experiencia de uso, materiales y procesos de fabricación.",
+      "related_subjects": ["Computación", "Matemáticas", "Español"],
+      "interest_keywords": ["diseño", "dibujar", "crear", "productos", "arte", "modelado", "prototipos", "creatividad", "objetos"]
+    },
+    {
+      "name": "Arquitectura",
+      "description": "Diseño de espacios y edificaciones considerando funcionalidad, estética, contexto y necesidades de las personas.",
+      "related_subjects": ["Matemáticas", "Físicas", "Computación"],
+      "interest_keywords": ["arquitectura", "diseño", "dibujar", "edificios", "espacios", "ciudades", "planos", "creatividad"]
+    },
+    {
+      "name": "Administración y Negocios",
+      "description": "Organización de recursos, proyectos y equipos para desarrollar y operar organizaciones.",
+      "related_subjects": ["Matemáticas", "Inglés", "Español"],
+      "interest_keywords": ["emprender", "negocios", "liderazgo", "organizar", "vender", "empresas", "proyectos", "trabajar en equipo"]
+    },
+    {
+      "name": "Comunicación",
+      "description": "Producción y análisis de mensajes y contenidos en medios, plataformas y proyectos comunicativos.",
+      "related_subjects": ["Español", "Inglés", "Computación"],
+      "interest_keywords": ["escribir", "leer", "fotografía", "video", "redes sociales", "periodismo", "comunicar", "historias", "idiomas"]
+    },
+    {
+      "name": "Ciencias del Deporte",
+      "description": "Estudio del movimiento, entrenamiento, rendimiento físico y promoción de la actividad física.",
+      "related_subjects": ["Deportes (actividades físicas)", "Biología", "Físicas"],
+      "interest_keywords": ["deporte", "ejercicio", "entrenar", "actividad física", "fútbol", "atletismo", "rendimiento", "salud"]
+    },
+    {
+      "name": "Matemáticas o Ciencia de Datos",
+      "description": "Uso de modelos matemáticos, estadística y programación para analizar información y resolver problemas.",
+      "related_subjects": ["Matemáticas", "Computación", "Inglés"],
+      "interest_keywords": ["matemáticas", "estadística", "datos", "investigar", "patrones", "programación", "resolver problemas", "lógica"]
+    }
+  ]
+}

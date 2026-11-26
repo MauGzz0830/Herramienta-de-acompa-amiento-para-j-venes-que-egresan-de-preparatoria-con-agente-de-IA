@@ -1,0 +1,3 @@
+Nombre de evento: Campamento de Introducción a la Robótica
+Fecha: 20 de Enero de 2027
+Descripción breve: Taller práctico donde los alumnos construirán y programarán robots básicos utilizando principios de física y computación.

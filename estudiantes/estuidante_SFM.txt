@@ -1,0 +1,12 @@
+Nombre: Sofía Martínez López
+Edad: 16
+
+Calificaciones (escala de 1 a 100):
+Español: 92
+Matemáticas: 88
+Inglés: 95
+Computación: 97
+Deportes (actividades físicas): 86
+Físicas: 84
+Química: 90
+Biología: 93

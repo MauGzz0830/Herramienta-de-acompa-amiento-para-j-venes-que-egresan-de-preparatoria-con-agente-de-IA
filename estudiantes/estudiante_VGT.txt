@@ -1,0 +1,12 @@
+Nombre: Valeria García Torres
+Edad: 18
+
+Calificaciones (escala de 1 a 100):
+Español: 96
+Matemáticas: 85
+Inglés: 91
+Computación: 88
+Deportes (actividades físicas): 92
+Físicas: 79
+Química: 86
+Biología: 98

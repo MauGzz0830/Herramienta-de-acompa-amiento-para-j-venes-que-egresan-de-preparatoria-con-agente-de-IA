@@ -1,0 +1,3 @@
+Nombre de evento: Hackathon Juvenil: Crea tu primera App
+Fecha: 15 de Noviembre de 2026
+Descripción breve: Un evento intensivo de fin de semana donde los estudiantes aprenderán a programar aplicaciones móviles para resolver problemas de su comunidad. Ideal para apasionados de la computación.

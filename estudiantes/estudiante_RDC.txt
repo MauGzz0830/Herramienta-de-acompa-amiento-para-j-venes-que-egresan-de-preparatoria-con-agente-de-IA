@@ -1,0 +1,12 @@
+Nombre: Renata Díaz Castillo
+Edad: 18
+
+Calificaciones (escala de 1 a 100):
+Español: 87
+Matemáticas: 72
+Inglés: 93
+Computación: 86
+Deportes (actividades físicas): 81
+Físicas: 75
+Química: 89
+Biología: 92

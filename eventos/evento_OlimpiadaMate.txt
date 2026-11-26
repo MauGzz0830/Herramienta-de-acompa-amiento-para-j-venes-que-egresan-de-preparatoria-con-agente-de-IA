@@ -1,0 +1,3 @@
+Nombre de evento: Olimpiada Regional de Matemáticas
+Fecha: 15 de Enero de 2027
+Descripción breve: Competencia para resolver problemas de lógica, álgebra y geometría. Dirigido a estudiantes con alta capacidad analítica que disfrutan los retos numéricos.

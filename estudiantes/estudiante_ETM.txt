@@ -1,0 +1,12 @@
+Nombre: Emiliano Torres Navarro
+Edad: 17
+
+Calificaciones (escala de 1 a 100):
+Español: 85
+Matemáticas: 89
+Inglés: 80
+Computación: 91
+Deportes (actividades físicas): 96
+Físicas: 87
+Química: 83
+Biología: 88

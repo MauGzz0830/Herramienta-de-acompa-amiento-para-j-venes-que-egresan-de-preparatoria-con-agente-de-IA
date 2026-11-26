@@ -1,0 +1,12 @@
+Nombre: Leonardo Vega Ortiz
+Edad: 16
+
+Calificaciones (escala de 1 a 100):
+Español: 80
+Matemáticas: 95
+Inglés: 84
+Computación: 90
+Deportes (actividades físicas): 93
+Físicas: 98
+Química: 92
+Biología: 86

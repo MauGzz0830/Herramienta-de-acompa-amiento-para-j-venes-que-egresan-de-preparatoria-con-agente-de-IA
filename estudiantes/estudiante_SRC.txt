@@ -1,0 +1,12 @@
+Nombre: Sebastián Ramírez Cruz
+Edad: 18
+
+Calificaciones (escala de 1 a 100):
+Español: 74
+Matemáticas: 82
+Inglés: 77
+Computación: 85
+Deportes (actividades físicas): 90
+Físicas: 88
+Química: 81
+Biología: 79

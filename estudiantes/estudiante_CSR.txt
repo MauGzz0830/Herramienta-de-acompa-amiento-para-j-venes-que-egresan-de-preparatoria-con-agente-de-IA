@@ -1,0 +1,12 @@
+Nombre: Camila Sánchez Rivera
+Edad: 17
+
+Calificaciones (escala de 1 a 100):
+Español: 90
+Matemáticas: 97
+Inglés: 94
+Computación: 99
+Deportes (actividades físicas): 87
+Físicas: 93
+Química: 95
+Biología: 91

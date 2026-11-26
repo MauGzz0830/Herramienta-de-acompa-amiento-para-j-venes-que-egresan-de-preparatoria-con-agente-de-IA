@@ -1,0 +1,12 @@
+Nombre: Regina Flores Morales
+Edad: 16
+
+Calificaciones (escala de 1 a 100):
+Español: 98
+Matemáticas: 93
+Inglés: 96
+Computación: 92
+Deportes (actividades físicas): 84
+Físicas: 90
+Química: 94
+Biología: 97

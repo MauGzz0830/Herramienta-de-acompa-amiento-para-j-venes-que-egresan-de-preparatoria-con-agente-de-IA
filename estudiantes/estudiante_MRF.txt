@@ -1,0 +1,12 @@
+Nombre: Mateo Rodríguez Flores
+Edad: 16
+
+Calificaciones (escala de 1 a 100):
+Español: 81
+Matemáticas: 76
+Inglés: 89
+Computación: 83
+Deportes (actividades físicas): 95
+Físicas: 80
+Química: 78
+Biología: 85
